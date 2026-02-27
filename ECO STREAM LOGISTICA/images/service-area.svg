@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="mapTitle mapDesc">
+  <title id="mapTitle">Approximate Service Area</title>
+  <desc id="mapDesc">A simplified map showing the town centre and an approximate 30 kilometer service radius.</desc>
+  <defs>
+    <linearGradient id="land" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#f6fbf6"/>
+      <stop offset="100%" stop-color="#eaf7ea"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0b3a20" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="url(#land)"/>
+
+  <!-- Stylized roads/river -->
+  <path d="M20 120 C160 80 260 160 420 120 C560 80 700 140 780 120" fill="none" stroke="#d0e9d1" stroke-width="8" stroke-linecap="round"/>
+  <path d="M40 380 C180 320 300 420 460 360 C600 300 720 380 760 360" fill="none" stroke="#e6f6e8" stroke-width="10" stroke-linecap="round"/>
+
+  <!-- Service area circle (approx 30km) -->
+  <g filter="url(#shadow)">
+    <circle cx="380" cy="240" r="160" fill="rgba(46,125,50,0.06)" stroke="#2E7D32" stroke-opacity="0.25" stroke-width="2"/>
+  </g>
+
+  <!-- Town centre marker -->
+  <g>
+    <circle cx="380" cy="240" r="12" fill="#2E7D32"/>
+    <text x="400" y="236" font-family="Montserrat, Arial, sans-serif" font-size="16" fill="#2E7D32">Town centre</text>
+  </g>
+
+  <!-- Caption -->
+  <text x="24" y="480" font-family="Montserrat, Arial, sans-serif" font-size="12" fill="#6b7280">Approximate service radius: 30 km</text>
+</svg>

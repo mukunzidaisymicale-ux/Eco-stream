@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="aTitle aDesc">
+  <title id="aTitle">Electric van in a neighbourhood</title>
+  <desc id="aDesc">Stylised graphic of an electric delivery van in a green neighbourhood.</desc>
+  <rect width="100%" height="100%" fill="#f6fbf6"/>
+  <g transform="translate(50,120)">
+    <rect x="40" y="60" rx="16" ry="16" width="520" height="120" fill="#2E7D32"/>
+    <rect x="560" y="80" rx="12" ry="12" width="60" height="60" fill="#2E7D32"/>
+    <circle cx="140" cy="200" r="30" fill="#0b6b3b"/>
+    <circle cx="420" cy="200" r="30" fill="#0b6b3b"/>
+  </g>
+</svg>

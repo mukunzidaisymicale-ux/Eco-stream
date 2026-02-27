@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-labelledby="vh800">
+  <title id="vh800">Placeholder electric van image (800w)</title>
+  <rect width="100%" height="100%" fill="#e6f8ee" />
+  <g fill="#2fa260">
+    <rect x="60" y="220" width="580" height="100" rx="12" />
+    <rect x="640" y="240" width="80" height="60" rx="8" />
+  </g>
+  <circle cx="200" cy="340" r="28" fill="#0b6b3b" />
+  <circle cx="520" cy="340" r="28" fill="#0b6b3b" />
+  <text x="60" y="120" font-family="Inter, Arial, sans-serif" font-size="28" fill="#073223">Eco-Stream electric delivery van (placeholder)</text>
+</svg>

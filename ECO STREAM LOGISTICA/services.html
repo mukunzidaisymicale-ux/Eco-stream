@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Services — Eco-Stream Logistics</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="container">
+      <a class="logo" href="index.html">Eco-Stream Logistics</a>
+      <nav id="primary-nav" aria-label="Primary" class="primary-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html" aria-current="page">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" role="main">
+    <section class="hero-alt" aria-labelledby="services-title">
+      <div class="container">
+        <h1 id="services-title">Our Services</h1>
+        <p class="lead">Fast, eco-friendly local courier delivery tailored for small businesses.</p>
+      </div>
+    </section>
+
+    <div class="container">
+      <!-- Rates Section -->
+      <section aria-labelledby="rates" class="rates-section">
+        <h2 id="rates">Delivery Rates</h2>
+        <div class="table-responsive">
+          <table class="rates">
+            <caption class="sr-only">Delivery rates by zone and parcel size</caption>
+            <thead>
+              <tr>
+                <th scope="col">Zone</th>
+                <th scope="col">Small (up to 2kg)</th>
+                <th scope="col">Medium (2–10kg)</th>
+                <th scope="col">Large (10–30kg)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Local (0–5 km)</th>
+                <td>£4.50</td>
+                <td>£6.50</td>
+                <td>£9.00</td>
+              </tr>
+              <tr>
+                <th scope="row">Nearby (5–15 km)</th>
+                <td>£6.00</td>
+                <td>£9.00</td>
+                <td>£13.50</td>
+              </tr>
+              <tr>
+                <th scope="row">Extended (15–30 km)</th>
+                <td>£10.00</td>
+                <td>£15.00</td>
+                <td>£22.00</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">Prices are indicative. Request a quote for business accounts or frequent routes.</p>
+      </section>
+
+      <!-- Delivery Services Section -->
+      <section class="services-showcase" aria-labelledby="delivery-services">
+        <h2 id="delivery-services">What We Deliver</h2>
+        <div class="services-grid">
+          <div class="service-item">
+            <div class="service-icon">📦</div>
+            <h3>Standard Parcels</h3>
+            <p>Local same-day delivery for packages, documents, and small items.</p>
+          </div>
+          <div class="service-item">
+            <div class="service-icon">🛒</div>
+            <h3>E-Commerce Fulfillment</h3>
+            <p>Direct-to-customer deliveries for online retailers and marketplaces.</p>
+          </div>
+          <div class="service-item">
+            <div class="service-icon">🏪</div>
+            <h3>B2B Logistics</h3>
+            <p>Regular scheduled deliveries for wholesale and business-to-business clients.</p>
+          </div>
+          <div class="service-item">
+            <div class="service-icon">⏱️</div>
+            <h3>Express Service</h3>
+            <p>Priority 2-hour window delivery for urgent local shipments.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Coverage Map Section -->
+      <section class="coverage-section" aria-labelledby="coverage-title">
+        <div class="coverage-content">
+          <div class="coverage-text">
+            <h2 id="coverage-title">Local Coverage</h2>
+            <p>We serve the Greater London area and surrounding regions with reliable, zero-emission delivery.</p>
+            <ul class="coverage-zones">
+              <li><strong>Local Zone:</strong> 0–5 km | Standard same-day delivery</li>
+              <li><strong>Nearby Zone:</strong> 5–15 km | Express scheduling available</li>
+              <li><strong>Extended Zone:</strong> 15–30 km | Planned delivery routes</li>
+            </ul>
+            <p><a class="btn" href="contact.html">Request Coverage Quote</a></p>
+          </div>
+          <div class="coverage-map">
+            <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" aria-label="Service coverage map showing three concentric zones">
+              <!-- Outer zone (Extended) -->
+              <circle cx="200" cy="150" r="130" fill="#E8F5E9" stroke="#A5D6A7" stroke-width="2" opacity="0.6"/>
+              <!-- Middle zone (Nearby) -->
+              <circle cx="200" cy="150" r="85" fill="#C8E6C9" stroke="#81C784" stroke-width="2" opacity="0.7"/>
+              <!-- Inner zone (Local) -->
+              <circle cx="200" cy="150" r="40" fill="#2E7D32" opacity="0.85"/>
+              <!-- Center location marker -->
+              <circle cx="200" cy="150" r="6" fill="white"/>
+              <!-- Zone labels -->
+              <text x="200" y="35" text-anchor="middle" font-size="12" font-weight="600" fill="#2E7D32">Extended (15–30 km)</text>
+              <text x="200" y="100" text-anchor="middle" font-size="12" font-weight="600" fill="#1B5E20">Nearby (5–15 km)</text>
+              <text x="200" y="155" text-anchor="middle" font-size="11" font-weight="600" fill="white">HQ</text>
+            </svg>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Eco-Stream Logistics</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

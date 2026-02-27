@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact — Eco-Stream Logistics</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="container">
+      <a class="logo" href="index.html">Eco-Stream Logistics</a>
+      <nav id="primary-nav" aria-label="Primary" class="primary-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" role="main">
+    <section class="hero-alt" aria-labelledby="contact-title">
+      <div class="container">
+        <h1 id="contact-title">Get in Touch</h1>
+        <p class="lead">Questions, complaints, or delivery inquiries — we're here to help.</p>
+      </div>
+    </section>
+
+    <div class="container contact-wrapper">
+      <div class="contact-section">
+        <h2>Send us a message</h2>
+        <form id="contact-form" class="form" action="https://formspree.io/f/mgolqwjv" method="post" novalidate>
+          <fieldset class="form-row">
+            <legend>What is this about?</legend>
+            <label><input type="radio" name="inquiry_type" value="question" checked> Question</label>
+            <label><input type="radio" name="inquiry_type" value="complaint"> Complaint</label>
+            <label><input type="radio" name="inquiry_type" value="general"> General inquiry</label>
+          </fieldset>
+
+          <div class="form-row">
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" required aria-required="true" placeholder="e.g. Sam Patel">
+          </div>
+
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required aria-required="true" placeholder="you@business.com">
+          </div>
+
+          <div class="form-row">
+            <label for="phone">Phone (optional)</label>
+            <input type="text" id="phone" name="phone" placeholder="For quick follow-up">
+          </div>
+
+          <div class="form-row">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Brief summary" required aria-required="true">
+          </div>
+
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required aria-required="true" placeholder="Tell us more..."></textarea>
+          </div>
+
+          <div class="form-row">
+            <button type="submit" class="btn">Send Message</button>
+          </div>
+
+          <div id="form-status" role="status" aria-live="polite" class="form-status"></div>
+        </form>
+      </div>
+
+      <aside class="contact-sidebar">
+        <div class="info-card">
+          <h3>Quick Contact</h3>
+          <p><strong>Phone:</strong> 0783979163</p>
+          <p><strong>Email:</strong> eco-stream.@gmail.com</p>
+          <p><strong>Hours:</strong> Mon–Sat, 08:00–18:00</p>
+        </div>
+
+        <div class="info-card">
+          <h3>Service Area</h3>
+          <p>Local deliveries within 30 km of town centre.</p>
+          <div class="map-placeholder" aria-hidden="false">
+            <img src="images/service-area.svg" alt="Map showing approximate 30 km service radius" loading="lazy">
+          </div>
+        </div>
+
+        <div class="info-card">
+          <h3>Need a Quote?</h3>
+          <p>Use the quote form below for custom delivery requests.</p>
+          <a href="#quote-section" class="btn" style="display:block;text-align:center;">Request a Quote</a>
+        </div>
+      </aside>
+    </div>
+
+    <section class="container quote-section" id="quote-section" aria-labelledby="quote-heading">
+      <h2 id="quote-heading">Request a Custom Quote</h2>
+      <p>Tell us about your delivery needs and we'll provide a tailored quote.</p>
+      <form id="quote-form" class="form" action="https://formspree.io/f/mgolqwjv" method="post" novalidate>
+        <div class="form-row">
+          <label for="q-name">Full name</label>
+          <input type="text" id="q-name" name="name" required aria-required="true">
+        </div>
+
+        <div class="form-row">
+          <label for="q-email">Email</label>
+          <input type="email" id="q-email" name="email" required aria-required="true">
+        </div>
+
+        <div class="form-row">
+          <label for="business">Business name (optional)</label>
+          <input type="text" id="business" name="business">
+        </div>
+
+        <div class="form-row">
+          <label for="details">Delivery details</label>
+          <textarea id="details" name="details" rows="4" required aria-required="true" placeholder="Tell us about your delivery needs..."></textarea>
+        </div>
+
+        <div class="form-row">
+          <button type="submit" class="btn">Request Quote</button>
+        </div>
+
+        <div id="quote-status" role="status" aria-live="polite" class="form-status"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Eco-Stream Logistics</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

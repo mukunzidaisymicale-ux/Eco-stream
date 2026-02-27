@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-labelledby="tTitle tDesc">
+  <title id="tTitle">Team photo placeholder</title>
+  <desc id="tDesc">Placeholder avatar image</desc>
+  <rect width="100%" height="100%" fill="#f4faf4"/>
+  <circle cx="100" cy="70" r="34" fill="#A5D6A7"/>
+  <rect x="38" y="120" width="124" height="50" rx="8" fill="#eaf7ea"/>
+</svg>
